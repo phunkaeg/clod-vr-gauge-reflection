@@ -1,7 +1,7 @@
 # CloD VR Gauge Reflection PoC
 
 A proof-of-concept that makes the baked instrument-glass reflections in
-**IL-2 Sturmovik: Cliffs of Dover** (Team Fusion / MEV) respond to head
+**IL-2 Sturmovik: Cliffs of Dover** respond to head
 movement in VR.
 
 On a flat monitor the reflection painted on a dial face was authored for a
@@ -93,7 +93,7 @@ correct signs and travel differ between aircraft. See the handoff doc.
 
 ## Status
 
-Working PoC — confirmed in the Spitfire cockpit responding to both HMD rotation
+Working PoC — confirmed in the Spitfire IIa cockpit responding to both HMD rotation
 and position. The per-frame BC3 re-encode is the only real cost and is throttled;
 a native engine fix (a UV transform in the gauge pixel shader fed by one `float4`
 of per-frame constant data) would be far cheaper and is the recommended path.
