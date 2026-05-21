@@ -109,3 +109,9 @@ analysis/dial_diffuse_15345.png            the original baked fisheye (reference
 third_party/openvr/openvr.h                Valve OpenVR SDK header
 *.md                                       handoff + reverse-engineering notes
 ```
+
+## License
+
+Released under the [MIT License](LICENSE) — free to use, modify, and
+redistribute. `third_party/openvr/openvr.h` is Valve's OpenVR SDK header and is
+covered by its own (BSD-3-Clause) license as noted in the file.
